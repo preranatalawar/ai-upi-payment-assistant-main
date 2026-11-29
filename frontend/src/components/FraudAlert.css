@@ -1,0 +1,137 @@
+.fraud-alert-container {
+  margin-bottom: 1rem;
+  padding: 1.25rem;
+  color: #e2e8f0;
+  background: rgba(15, 23, 42, 0.8);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  border-left: 4px solid #f59e0b;
+  border-radius: 1rem;
+}
+
+.alert-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.alert-icon {
+  display: flex;
+  width: 2.75rem;
+  height: 2.75rem;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.alert-info h4 {
+  margin: 0;
+  color: #f8fafc;
+  font-size: 1rem;
+}
+
+.alert-time,
+.alert-status,
+.alert-disclaimer {
+  margin: 0.4rem 0 0;
+  color: #94a3b8;
+  font-size: 0.8rem;
+}
+
+.alert-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.detail-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-width: 0;
+}
+
+.detail-item label {
+  color: #94a3b8;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.detail-item span {
+  overflow-wrap: anywhere;
+}
+
+.amount-badge {
+  color: #fda4af;
+  font-weight: 700;
+}
+
+.risk-score-bar {
+  width: 100%;
+  height: 0.5rem;
+  overflow: hidden;
+  background: #1e293b;
+  border-radius: 1rem;
+}
+
+.risk-fill {
+  height: 100%;
+  border-radius: inherit;
+  transition: width 0.3s ease;
+}
+
+.risk-percentage {
+  color: #f8fafc;
+  font-weight: 700;
+}
+
+.severity-badge {
+  width: fit-content;
+  padding: 0.2rem 0.65rem;
+  color: #fff;
+  border-radius: 1rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.alert-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.8rem;
+}
+
+.review-btn {
+  padding: 0.55rem 0.8rem;
+  color: #cbd5e1;
+  background: #1e293b;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 0.65rem;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.review-btn:hover:not(:disabled) {
+  background: #334155;
+}
+
+.review-btn.selected,
+.review-btn:disabled {
+  color: #67e8f9;
+  border-color: rgba(34, 211, 238, 0.45);
+  cursor: default;
+}
+
+.alert-disclaimer {
+  margin-top: 0.8rem;
+  font-style: italic;
+}
+
+@media (max-width: 640px) {
+  .alert-details {
+    grid-template-columns: 1fr;
+  }
+}
