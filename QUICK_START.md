@@ -144,6 +144,15 @@ npm run build
 npm test
 ```
 
+### iOS App (macOS with Xcode)
+```bash
+cd frontend
+npm install
+npm run ios:sync
+npm run ios:open
+```
+In Xcode, select the **App** scheme and an iPhone simulator, then press **Run**. For a physical iPhone, select your development team under **Signing & Capabilities**. Set `REACT_APP_API_URL` to an HTTPS backend address reachable by the phone before syncing; `localhost` on a physical iPhone points to the phone itself.
+
 ### AI Model
 ```bash
 # Run with debug
